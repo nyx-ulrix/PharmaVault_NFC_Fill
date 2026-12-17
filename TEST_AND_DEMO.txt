@@ -18,7 +18,7 @@ millivolts, so its numeric raw diagnostic differs from the MSP ADC output.
 Touch the NTC briefly: its reading should trend upward. A disconnected sensor
 must become unavailable/fault rather than a plausible zero. Restore it with
 power off before continuing. Demo temperature limits are 20 to 30 C.
-Humidity warns above the configured threshold (factory default 95% RH).
+Humidity warns above the configured threshold (factory default 90% RH, the top of the DHT11 rated range).
 Pause the daily schedule and stop both motor test modes for raw IR checks.
 With no hand, record GPIO14 HIGH (1). With a hand, record LOW (0). The Test
 screen shows the GPIO state. Keep actual screenshots or serial logs.
