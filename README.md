@@ -4,7 +4,7 @@
 
 ![Dashboard walkthrough](docs/media/dashboard-walkthrough.gif)
 
-> Team project (Team P1-7, CEG2002), built in November 2026. Malcolm Liew Jia En wrote the hardware timers, IR sampling ISR, clock sync and the web dashboard with its mascot. Contributor per section is marked in the source headers.
+> Team project (Team P1-7, SIT CEG2001/2002: Sensors and Control, Embedded Systems Design), built in November 2026. Malcolm Liew Jia En wrote the hardware timers, IR sampling ISR, clock sync and the web dashboard with its mascot. Contributor per section is marked in the source headers.
 
 ## For recruiters
 
@@ -60,7 +60,9 @@ More diagrams (dose state machine, NFC sequence, module map) are in [docs/archit
 
 ## Visual demo
 
-There are no photos of the physical build in the repository. The screenshots below are the real dashboard page from
+**Hardware demo video:** [youtu.be/JTCHQ3BLkeE](https://youtu.be/JTCHQ3BLkeE) shows the 3D-printed pillbox, carousel and healthcare station working.
+
+The screenshots below are the real dashboard page from
 the firmware, served by `tools/dashboard_preview.mjs` with sample data (see [docs/guides.md](docs/guides.md)).
 Full recording: [docs/media/dashboard-walkthrough.mp4](docs/media/dashboard-walkthrough.mp4).
 
